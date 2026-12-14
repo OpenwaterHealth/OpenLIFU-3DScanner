@@ -145,4 +145,4 @@ Openwater welcomes contributions. Please see the organization-level [CONTRIBUTIN
 
 ## License
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See [LICENSE](LICENSE) for the full text.
+This project is licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) for the full text.
